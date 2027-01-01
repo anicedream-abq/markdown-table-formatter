@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Markdown Table Formatter</title>
+<style>body{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;background:#101828;color:#f8fafc}textarea{width:100%;min-height:180px;box-sizing:border-box;padding:.8em;border-radius:.6em;font-family:ui-monospace,monospace}button{font:inherit;padding:.55em 1em;border-radius:.5em;border:0;background:#175cd3;color:#fff;cursor:pointer}footer{margin-top:2rem;color:#98a2b3}footer a{color:#84adff}</style></head>
+<body><h1>Markdown Table Formatter</h1><p>Paste CSV, TSV, or a messy Markdown table. Get a clean, aligned Markdown table. Everything runs locally in your browser.</p>
+<label>Input<textarea id="input" placeholder="Name,Role,City&#10;Ada,Engineer,London&#10;Grace,Admiral,New York"></textarea></label>
+<p><button id="format">Format table</button> <button id="copy">Copy result</button> <span id="status"></span></p>
+<label>Markdown output<textarea id="output" readonly></textarea></label>
+<footer>Built by <a href="https://anicedream.org">A Nice Dream</a> · <a href="https://github.com/anicedream-abq/markdown-table-formatter">Source on GitHub</a></footer>
+<script src="app.js"></script></body></html>
